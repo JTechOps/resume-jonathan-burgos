@@ -1,41 +1,86 @@
 
     
   
-# Jonathan Haysan Burgos Saldivia
+<p align="center">
+  <img src="./retrato.png" width="172" alt="Retrato de Jonathan Burgos">
+</p>
 
-**Automatización con Python · Infraestructura TI · Gestión de operaciones**
-
-Punta Arenas, Magallanes, Chile · [jonathanburgoss@outlook.com](mailto:jonathanburgoss@outlook.com)
+<h1 align="center">Jonathan Haysan Burgos Saldivia</h1>
+<p align="center">
+  <strong>Ingeniero de Ejecución en Administración</strong><br>
+  Gestión de operaciones · Tecnología · Transformación digital
+</p>
+<p align="center">
+  Punta Arenas, Magallanes, Chile · <a href="mailto:jonathanburgoss@outlook.com">jonathanburgoss@outlook.com</a>
+</p>
 
 ---
 
-Soy ingeniero de ejecución en Administración y técnico de nivel superior en Computación. Trabajo con los equipos que usan la tecnología a diario. Estudio cómo realizan sus tareas, identifico qué se puede automatizar y pruebo las soluciones con casos reales.
+## Perfil profesional
 
-En la Universidad de Magallanes pasé de digitalizar documentos a estar a cargo del soporte computacional. Años después, reuní ambas experiencias en un proyecto municipal donde desarrollé software para convertir lotes de escaneos en comprobantes que se pueden buscar, identificar y revisar.
+Combino mi formación en administración y computación para organizar el trabajo entre personas, equipos y sistemas. En la Universidad de Magallanes pasé de digitalizar documentos a coordinar proyectos de modernización y gestionar el soporte informático en cinco edificios.
 
-> **114.137 páginas** en un proyecto municipal de digitalización.  
-> **182 puntos de red** en un diseño de conectividad institucional.  
-> **70 % menos de tamaño** en los PDF que optimicé en la Universidad de Magallanes.
+En Austral Nexxa coordiné el flujo de trabajo desde el escaneo hasta la entrega de comprobantes municipales. También desarrollé, con apoyo de IA, el software que permitió separar los comprobantes y verificar qué páginas correspondían a cada archivo.
 
-## Proyectos
+**Me interesa coordinar operaciones y proyectos tecnológicos** donde pueda participar tanto en la planificación como en la implementación y el seguimiento de resultados.
 
-### 01 · De escaneos a comprobantes con texto buscable
+### Resultados destacados
 
-**Austral Nexxa SpA · Servicio para la Municipalidad de San Gregorio · 2026**
+| Alcance | Trabajo realizado |
+|---:|---|
+| **114.137 páginas** | Procesamiento documental junto al equipo de Austral Nexxa. |
+| **182 puntos** | Diseño de una red institucional para la Universidad de Magallanes. |
+| **Más de 100 funcionarios** | Administración de infraestructura que también daba servicio a 30 aulas. |
+| **70 % de reducción** | Disminución del tamaño de los PDF tratados con scripts en Bash. |
 
-`Python` `Ubuntu` `Fish` `OpenCV` `Tesseract OCR` `PyMuPDF`
+## Áreas de trabajo
 
-**El problema.** Los lotes de escaneo contenían comprobantes de ingresos y egresos de distintos años, con formularios de tamaños y formatos diferentes. Había que reconocer dónde empezaba cada comprobante, reunir sus páginas y conservar firmas, timbres y anotaciones durante la limpieza de imágenes.
+**Gestión y operaciones**  
+Planifico etapas de trabajo, defino requisitos con muestras reales y preparo controles de calidad, inventarios e informes de entrega.
 
-**Mi aporte.** Participé en la ejecución técnica junto con los operadores de escaneo. Definí requisitos a partir de muestras reales y desarrollé, con asistencia de IA, un programa en Python que adapté y depuré mediante pruebas sucesivas. Coordiné el paso de los lotes entre escaneo, procesamiento, revisión y entrega.
+**Transformación digital**  
+Identifico tareas repetitivas y desarrollo herramientas para procesar documentos por lotes. Pruebo las soluciones con casos difíciles, como formularios que cambian de tamaño o tienen firmas cerca de los bordes.
 
-**Cómo funcionaba el proceso**
+**Infraestructura tecnológica**  
+Diseño redes, administro sistemas y desarrollo herramientas de monitoreo. Documento procedimientos y capacito a quienes utilizan los equipos.
+
+**Operaciones en terreno**  
+Mi experiencia incluye la observación de seguridad en una planta industrial y el transporte profesional de pasajeros. Cuento además con formación en instalaciones eléctricas de baja tensión.
+
+---
+
+## Proyectos destacados
+
+### 01 · Digitalización de comprobantes municipales
+
+**Austral Nexxa SpA · Municipalidad de San Gregorio · 2026**
+
+**El desafío.** Un lote escaneado podía contener varios comprobantes de ingresos y egresos. Para consultar uno de ellos había que identificar su primera página, reunir sus páginas y conservar firmas, timbres y anotaciones.
+
+**Mi responsabilidad.** Coordiné con los operadores las etapas de escaneo, procesamiento, revisión y entrega. Analicé errores en muestras reales, definí los requisitos del programa, desarrollé y depuré la solución en Python con asistencia de IA.
+
+**El resultado.** El equipo entregó 8.862 PDF con texto buscable, organizados por tipo documental, año y archivador. Preparé los índices en Excel y los registros que permitían contrastar los archivos con las páginas procesadas. Los documentos municipales se procesaron localmente en Linux.
+
+<details>
+<summary><strong>Ver el flujo de trabajo y los controles de calidad</strong></summary>
+
+```mermaid
+flowchart TD
+    A["Escaneo por lotes"] --> B["Corrección de imágenes"]
+    B --> C["OCR y separación de comprobantes"]
+    C --> D["Revisión de archivos y páginas"]
+    D --> E["Índices, inventario y entrega"]
+    classDef proceso fill:#103D50,color:#FFFFFF,stroke:#103D50
+    classDef control fill:#914B2A,color:#FFFFFF,stroke:#914B2A
+    class A,B,C,E proceso
+    class D control
+```
 
 1. **Preparación de imágenes.** Corregí orientación, inclinación, márgenes y sombras. Ajusté el tamaño y la posición de formularios repetidos para que se pudieran comparar entre páginas.
 2. **Reconocimiento.** Configuré Tesseract y OCRmyPDF para obtener texto buscable. Combiné expresiones regulares principales y auxiliares para detectar el inicio de los comprobantes.
 3. **Clasificación.** Automaticé la separación y el nombre de los PDF. Organicé la salida por tipo documental, año y archivador.
 4. **Trazabilidad.** Generé índices de Excel, registros CSV, manifiestos e informes HTML para comprobar la correspondencia entre archivos y páginas.
-5. **Entrega.** Preparé el inventario, el informe de entrega y el certificado de eliminación de copias de trabajo.
+5. **Cierre.** Preparé el inventario, el informe de entrega y el certificado de eliminación de copias de trabajo.
 
 **Inventario final del equipo**
 
@@ -49,50 +94,7 @@ En la Universidad de Magallanes pasé de digitalizar documentos a estar a cargo 
 
 La entrega del 7 de diciembre de 2026 incluyó comprobantes de 2015 a 2020 y de 2025.
 
-<details>
-<summary><strong>Decisiones técnicas, rendimiento y tratamiento de la información</strong></summary>
-
-- **Procesamiento local.** Los documentos municipales se procesaron en equipos Linux sin enviarlos a servicios de procesamiento en la nube.
-- **Recuperación de tareas.** Incorporé reutilización de resultados en caché y mecanismos para reanudar ejecuciones interrumpidas sin repetir etapas costosas. También trabajé con procesamiento paralelo.
-- **Control visual.** Probé la detección de páginas en blanco y ajusté la limpieza de bordes y caracteres para conservar anotaciones y otros elementos relevantes.
-- **Criterios de salida.** El proyecto especificaba RGB de 24 bits, 300 dpi, formato Folio vertical, texto buscable y PDF/A-2b. El índice de entrega registró la conformidad de los 8.862 PDF según los controles internos del proyecto.
-- **Otras herramientas.** NumPy, Ghostscript, veraPDF, openpyxl y JSON.
-
 </details>
 
-### 02 · Conectividad y soporte en cinco edificios
-
-**Universidad de Magallanes · 2022–2025**
-
-`Redes LAN y Wi-Fi` `Monitoreo` `Soporte a usuarios`
-
-Administré infraestructura tecnológica para **más de 100 funcionarios y 30 aulas** distribuidas en cinco edificios. El trabajo combinaba la atención diaria de incidencias con la planificación de mejoras para la universidad.
-
-- Diseñé una red institucional de **182 puntos** y participé en la implementación de infraestructura de conectividad.
-- Desarrollé herramientas para monitorear la infraestructura y automaticé tareas de soporte.
-- Coordiné proyectos de modernización, redacté procedimientos y capacité a funcionarios en el uso de los recursos tecnológicos.
-
-### 03 · Optimización de archivos PDF y gestión documental
-
-**Universidad de Magallanes · 2018–2019**
-
-`Bash` `Debian` `Alfresco`
-
-Mientras trabajaba en digitalización, escribí scripts en Bash para automatizar el procesamiento de archivos. Logré **reducir en un 70 % el tamaño de los PDF** tratados e implementé Alfresco sobre Debian para gestionar documentación institucional.
-
----
-
-## Experiencia
-
-### Austral Nexxa SpA · Desarrollo y operación de software documental
-
-**12 de noviembre – 6 de diciembre de 2026** · Magallanes
-
-Trabajé para Austral Nexxa en el servicio de digitalización municipal. Mi responsabilidad abarcó el análisis de errores, el desarrollo asistido por IA, las pruebas con escaneos reales y la preparación de los controles de entrega.
-
-### Uber e inDrive · Conductor profesional independiente
-
-**Marzo – diciembre de 2026** · Punta Arenas
-
-Trabajé por cuenta propia en el transporte de pasajeros con un taxi arrendado. Organicé mis jornadas, planifiqué los recorridos y atendí directamente a los pasajeros de ambas plataformas.
+<details>
 
