@@ -7,8 +7,6 @@
 
 Punta Arenas, Magallanes, Chile · [jonathanburgoss@outlook.com](mailto:jonathanburgoss@outlook.com)
 
-[Proyectos](#proyectos) · [Experiencia](#experiencia) · [Habilidades](#habilidades) · [Formación](#credenciales)
-
 ---
 
 Soy ingeniero de ejecución en Administración y técnico de nivel superior en Computación. Trabajo con los equipos que usan la tecnología a diario. Estudio cómo realizan sus tareas, identifico qué se puede automatizar y pruebo las soluciones con casos reales.
